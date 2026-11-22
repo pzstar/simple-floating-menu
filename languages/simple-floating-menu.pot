@@ -1,530 +1,1566 @@
-#, fuzzy
+# Copyright (C) 2026 HashThemes
+# This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Simple Floating Menu\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-10 05:10+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Project-Id-Version: Simple Floating Menu 1.6.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/simple-floating-menu\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: \n"
-"Language: \n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Loco https://localise.biz/\n"
-"X-Loco-Version: 2.3.1; wp-5.3.2"
+"POT-Creation-Date: 2026-11-22T11:14:50+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: simple-floating-menu\n"
 
-#: simple-floating-menu.php:473
-msgid "Add New"
+#. Plugin Name of the plugin
+#: simple-floating-menu.php
+#: includes/class-simple-floating-menu.php:76
+#: includes/class-simple-floating-menu.php:77
+msgid "Simple Floating Menu"
 msgstr ""
 
-#. To add an additional character subset specific to your language,
-#. translate this to 'greek', 'cyrillic', 'devanagari' or 'vietnamese'. Do not translate into your own language.
-#: frontend.php:93
+#. Plugin URI of the plugin
+#: simple-floating-menu.php
+msgid "https://github.com/pzstar/simple-floating-menu"
+msgstr ""
+
+#. Description of the plugin
+#: simple-floating-menu.php
+msgid "Simple Floating Menu adds a stylish designed menu in your website."
+msgstr ""
+
+#. Author of the plugin
+#: simple-floating-menu.php
+msgid "HashThemes"
+msgstr ""
+
+#. Author URI of the plugin
+#: simple-floating-menu.php
+msgid "https://hashthemes.com"
+msgstr ""
+
+#: frontend.php:101
+msgid "Edit"
+msgstr ""
+
+#. Translators: To add an additional character subset specific to your language, translate this to 'greek', 'cyrillic', 'devanagari' or 'vietnamese'. Do not translate into your own language.
+#: frontend.php:190
 msgctxt "Add new subset (greek, cyrillic, devanagari, vietnamese)"
 msgid "no-subset"
 msgstr ""
 
-#: simple-floating-menu.php:577
-msgid "Blur"
+#: inc/free-vs-pro-table.php:15
+msgid "Menus and designs"
 msgstr ""
 
-#: inc/google-fonts-list.php:139
-msgid "Bold"
+#: inc/free-vs-pro-table.php:17
+msgid "Kinds of menu"
 msgstr ""
 
-#: simple-floating-menu.php:502
-msgid "Bottom Left"
+#: inc/free-vs-pro-table.php:17
+msgid "Floating button bar"
 msgstr ""
 
-#: simple-floating-menu.php:503
-msgid "Bottom Middle"
+#: inc/free-vs-pro-table.php:17
+msgid "Floating bars, circular fans, one page navigation, side panels, skew panels, full screen and icon menus"
 msgstr ""
 
-#: simple-floating-menu.php:504
-msgid "Bottom Right"
+#: inc/free-vs-pro-table.php:18
+msgid "Floating bar styles"
 msgstr ""
 
-#: simple-floating-menu.php:308
-msgid "Button"
+#: inc/free-vs-pro-table.php:18
+msgid "10, plus quarter, half and full circular"
 msgstr ""
 
-#: simple-floating-menu.php:434
-msgid "Button Background Color"
+#: inc/free-vs-pro-table.php:19
+msgid "Ready made designs"
 msgstr ""
 
-#: simple-floating-menu.php:445
-msgid "Button Background Color Hover"
+#: inc/free-vs-pro-table.php:19
+msgid "100+, imported in one click"
 msgstr ""
 
-#: simple-floating-menu.php:542
-msgid "Button Height"
+#: inc/free-vs-pro-table.php:20
+msgid "Unlimited menus and buttons"
 msgstr ""
 
-#: simple-floating-menu.php:441
-msgid "Button Icon Color"
+#: inc/free-vs-pro-table.php:21
+msgid "Menu builder screen"
 msgstr ""
 
-#: simple-floating-menu.php:449
-msgid "Button Icon Color Hover"
+#: inc/free-vs-pro-table.php:22
+msgid "Build a menu from a WordPress nav menu"
 msgstr ""
 
-#: simple-floating-menu.php:496
-msgid "Button Position"
+#: inc/free-vs-pro-table.php:23
+msgid "Submenus"
 msgstr ""
 
-#: simple-floating-menu.php:564
-msgid "Button Shadow"
+#: inc/free-vs-pro-table.php:23
+msgid "Multi level, with 7 open animations"
 msgstr ""
 
-#: simple-floating-menu.php:521
-msgid "Button Style"
+#: inc/free-vs-pro-table.php:27
+#: standalone/views/builder.php:150
+#: standalone/views/builder.php:262
+msgid "Design"
 msgstr ""
 
-#: simple-floating-menu.php:406
-msgid "Button Url"
+#: inc/free-vs-pro-table.php:29
+msgid "8 screen positions with offsets"
 msgstr ""
 
-#: simple-floating-menu.php:553
-msgid "Button Width"
+#: inc/free-vs-pro-table.php:30
+msgid "Button shapes"
 msgstr ""
 
-#: simple-floating-menu.php:203
-msgid "Buttons"
+#: inc/free-vs-pro-table.php:31
+msgid "Font icons"
 msgstr ""
 
-#: simple-floating-menu.php:900
-msgid "Buy Premium Version"
+#: inc/free-vs-pro-table.php:31
+msgid "5 packs, 12,000+"
 msgstr ""
 
-#: inc/google-fonts-list.php:149
-msgid "Capitalize"
+#: inc/free-vs-pro-table.php:31
+msgid "7 packs, 13,000+"
 msgstr ""
 
-#: simple-floating-menu.php:876
-msgid "Choose an json file or drag it here"
+#: inc/free-vs-pro-table.php:32
+msgid "Your own image icons"
 msgstr ""
 
-#: simple-floating-menu.php:312
-msgid "Choose Icon"
+#: inc/free-vs-pro-table.php:33
+msgid "Animated hamburger trigger icons"
 msgstr ""
 
-#: simple-floating-menu.php:1293
-msgid "Dismiss this notice."
+#: inc/free-vs-pro-table.php:34
+msgid "Colors per button, and 1,900+ Google fonts"
 msgstr ""
 
-#: simple-floating-menu.php:281
-msgid "Display Setting Button on Menu"
+#: inc/free-vs-pro-table.php:35
+msgid "Separate sizes and spacing for tablet and mobile"
 msgstr ""
 
-#: simple-floating-menu.php:282
-msgid ""
-"Displays only for the Administrator on the Frontend so that you can quickly "
-"access the setting page for edit."
+#: inc/free-vs-pro-table.php:39
+msgid "Animation"
 msgstr ""
 
-#: simple-floating-menu.php:854
-msgid "Download Settings"
+#: inc/free-vs-pro-table.php:41
+msgid "Ways for a floating bar to appear"
 msgstr ""
 
-#: frontend.php:57
-msgid "Edit"
+#: inc/free-vs-pro-table.php:42
+msgid "Hover and idle animations for the trigger button"
 msgstr ""
 
-#: simple-floating-menu.php:341
-msgid "Elegant Icon"
+#: inc/free-vs-pro-table.php:42
+msgid "29 hover, 12 idle"
 msgstr ""
 
-#: simple-floating-menu.php:268
-msgid "Enable Floating Menu"
+#: inc/free-vs-pro-table.php:43
+msgid "Panel entrance and exit animations"
 msgstr ""
 
-#: simple-floating-menu.php:333
-msgid "Essential Icon"
+#: inc/free-vs-pro-table.php:44
+msgid "Full screen wave transitions"
 msgstr ""
 
-#: simple-floating-menu.php:848
-msgid "Export Settings"
+#: inc/free-vs-pro-table.php:48
+msgid "Where and when a menu shows"
 msgstr ""
 
-#: simple-floating-menu.php:776
-msgid "Floating Menu Bottom Offset"
+#: inc/free-vs-pro-table.php:50
+msgid "Chosen pages, posts, archives, search and 404"
 msgstr ""
 
-#: simple-floating-menu.php:788
-msgid "Floating Menu Left Offset"
+#: inc/free-vs-pro-table.php:51
+msgid "Logged in visitors and chosen user roles"
 msgstr ""
 
-#: simple-floating-menu.php:800
-msgid "Floating Menu Right Offset"
+#: inc/free-vs-pro-table.php:52
+msgid "On a schedule of dates and weekdays"
 msgstr ""
 
-#: simple-floating-menu.php:764
-msgid "Floating Menu Top Offset"
+#: inc/free-vs-pro-table.php:53
+msgid "Hidden on desktop, tablet or mobile"
 msgstr ""
 
-#: simple-floating-menu.php:329
-msgid "Font Awesome"
+#: inc/free-vs-pro-table.php:54
+msgid "Only after scrolling, and hidden while scrolling down"
 msgstr ""
 
-#: simple-floating-menu.php:625
-msgid "Font Family"
+#: inc/free-vs-pro-table.php:55
+msgid "A different menu per language"
 msgstr ""
 
-#: simple-floating-menu.php:717
-msgid "Font Size"
+#: inc/free-vs-pro-table.php:59
+msgid "Content"
 msgstr ""
 
-#: simple-floating-menu.php:659
-msgid "Font Style"
+#: inc/free-vs-pro-table.php:61
+msgid "Tooltips, and buttons that scroll to a section, the top or the bottom"
 msgstr ""
 
-#: simple-floating-menu.php:960
-msgid "Full Circular"
+#: inc/free-vs-pro-table.php:62
+msgid "Header logo, search form, social icons and footer text"
 msgstr ""
 
-#: simple-floating-menu.php:1018
-msgid "Full Screen Menu"
+#: inc/free-vs-pro-table.php:63
+msgid "Item descriptions and badges"
 msgstr ""
 
-#: simple-floating-menu.php:959
-msgid "Half Circular"
+#: inc/free-vs-pro-table.php:64
+msgid "Panel content built in Elementor"
 msgstr ""
 
-#. Author of the plugin
-msgid "HashThemes"
+#: inc/free-vs-pro-table.php:68
+msgid "Workflow and support"
 msgstr ""
 
-#: simple-floating-menu.php:529
-msgid "Hexagon"
+#: inc/free-vs-pro-table.php:70
+msgid "Export and import a menu"
 msgstr ""
 
-#: simple-floating-menu.php:514
-msgid "Horizontal"
+#: inc/free-vs-pro-table.php:71
+msgid "Duplicate a menu as the other menu type"
 msgstr ""
 
-#. URI of the plugin
-msgid "https://github.com/pzstar/simple-floating-menu"
+#: inc/free-vs-pro-table.php:72
+msgid "Serve Google fonts from your own server"
 msgstr ""
 
-#. Author URI of the plugin
-msgid "https://hashthemes.com"
+#: inc/free-vs-pro-table.php:73
+msgid "Support"
 msgstr ""
 
-#: simple-floating-menu.php:1255
-msgid "I have already rated"
+#: inc/free-vs-pro-table.php:73
+msgid "Community forum"
 msgstr ""
 
-#: simple-floating-menu.php:325
-msgid "Ico Font"
+#: inc/free-vs-pro-table.php:73
+msgid "Premium support"
 msgstr ""
 
-#: simple-floating-menu.php:593
-msgid "Icon Size"
+#: inc/free-vs-pro-table.php:88
+msgid "Included"
 msgstr ""
 
-#: simple-floating-menu.php:604
-msgid "Icon Vertical Position"
+#: inc/free-vs-pro-table.php:91
+msgid "Not included"
 msgstr ""
 
-#: simple-floating-menu.php:880
-msgid "Import"
+#: inc/free-vs-pro-table.php:100
+msgid "Super Floating & Flying Menu"
 msgstr ""
 
-#: simple-floating-menu.php:861
-msgid "Import Settings"
+#: inc/free-vs-pro-table.php:101
+msgid "Everything in Simple Floating Menu, and a lot more"
 msgstr ""
 
-#: simple-floating-menu.php:213
-msgid "Import/Export"
+#: inc/free-vs-pro-table.php:102
+msgid "The premium version keeps every floating bar you have built and adds side panel, full screen and one page menus, over 100 ready made designs, animations, and full control over who sees each menu and when."
 msgstr ""
 
-#: simple-floating-menu.php:482
-msgid ""
-"It is required to load the Google Fonts locally in order to comply with GDPR."
-" However, if your website is not required to comply with GDPR then you can "
-"check this field off."
+#: inc/free-vs-pro-table.php:106
+#: inc/free-vs-pro-table.php:150
+msgid "Upgrade to Pro"
 msgstr ""
 
-#: simple-floating-menu.php:409
-msgid "Leaving empty will not display the button"
+#: inc/free-vs-pro-table.php:109
+msgid "See the Pro demos"
 msgstr ""
 
-#: simple-floating-menu.php:745
-msgid "Letter Spacing"
+#: inc/free-vs-pro-table.php:116
+msgid "Features in Simple Floating Menu compared with Super Floating & Flying Menu"
 msgstr ""
 
-#: simple-floating-menu.php:731
-msgid "Line Height"
+#: inc/free-vs-pro-table.php:119
+msgid "Feature"
 msgstr ""
 
-#: inc/google-fonts-list.php:157
-msgid "Line-through"
+#: inc/free-vs-pro-table.php:120
+msgid "Free"
 msgstr ""
 
-#: simple-floating-menu.php:482
-msgid "Load Google Fonts Locally"
+#: inc/free-vs-pro-table.php:122
+msgid "Pro"
 msgstr ""
 
-#: inc/google-fonts-list.php:148
-msgid "Lowercase"
+#: inc/free-vs-pro-table.php:146
+msgid "Your current plugin"
 msgstr ""
 
-#: simple-floating-menu.php:337
-msgid "Material Icon"
+#: inc/free-vs-pro-table.php:159
+msgid "Menus built on the Floating Menus screen carry over as they are, with no import step, and this plugin stands down while the premium one is active. A bar built on the Simple Floating Menu screen moves across with the premium plugin's Import From Free."
 msgstr ""
 
-#: simple-floating-menu.php:505
-msgid "Middle Left"
+#. translators: %s: support email address, as a link.
+#: inc/free-vs-pro-table.php:166
+msgid "Questions before you buy? Email us at %s."
 msgstr ""
 
-#: simple-floating-menu.php:506
-msgid "Middle Right"
-msgstr ""
-
-#: inc/google-fonts-list.php:146 inc/google-fonts-list.php:155
-msgid "None"
+#: inc/free-vs-pro.php:13
+#: inc/free-vs-pro.php:18
+#: includes/class-simple-floating-menu.php:92
+#: includes/class-simple-floating-menu.php:93
+#: includes/class-simple-floating-menu.php:273
+msgid "Free vs Pro"
 msgstr ""
 
 #: inc/google-fonts-list.php:138
 msgid "Normal"
 msgstr ""
 
-#: simple-floating-menu.php:420 simple-floating-menu.php:427
-msgid "Open in New Tab"
+#: inc/google-fonts-list.php:139
+msgid "Bold"
 msgstr ""
 
-#: simple-floating-menu.php:511
-msgid "Orientation"
-msgstr ""
-
-#: simple-floating-menu.php:532
-msgid "Oval"
-msgstr ""
-
-#: inc/google-fonts-list.php:158
-msgid "Overline"
-msgstr ""
-
-#: simple-floating-menu.php:528
-msgid "Pentagon"
-msgstr ""
-
-#: simple-floating-menu.php:1204
-msgid "Please upload a file to import"
-msgstr ""
-
-#: simple-floating-menu.php:1198
-msgid "Please upload a valid .json file"
-msgstr ""
-
-#: simple-floating-menu.php:896
-msgid "Premium Demos"
-msgstr ""
-
-#: simple-floating-menu.php:218
-msgid "Premium Features"
-msgstr ""
-
-#: simple-floating-menu.php:958
-msgid "Quater Circular"
-msgstr ""
-
-#: simple-floating-menu.php:531
-msgid "Rabbet"
-msgstr ""
-
-#: simple-floating-menu.php:524
-msgid "Rectangle"
-msgstr ""
-
-#: simple-floating-menu.php:527
-msgid "Rhombus"
-msgstr ""
-
-#: simple-floating-menu.php:525
-msgid "Round"
-msgstr ""
-
-#: simple-floating-menu.php:476 simple-floating-menu.php:837
-msgid "Save Settings"
-msgstr ""
-
-#: simple-floating-menu.php:208
-msgid "Settings"
-msgstr ""
-
-#: simple-floating-menu.php:1141
-msgid "Settings saved!"
-msgstr ""
-
-#: simple-floating-menu.php:1016
-msgid "Side Panel Menu"
-msgstr ""
-
-#. Name of the plugin
-#: simple-floating-menu.php:86 simple-floating-menu.php:87
-msgid "Simple Floating Menu"
-msgstr ""
-
-#. Description of the plugin
-msgid "Simple Floating Menu adds a stylish designed menu in your website."
-msgstr ""
-
-#: simple-floating-menu.php:226
-msgid "Simple Floating Menu Settings"
-msgstr ""
-
-#: simple-floating-menu.php:1017
-msgid "Skew Side Panel Menu"
-msgstr ""
-
-#: simple-floating-menu.php:1132
-msgid "Sorry, your nonce was not correct. Please try again."
-msgstr ""
-
-#: simple-floating-menu.php:816
-msgid "Spacing Between Buttons"
-msgstr ""
-
-#: simple-floating-menu.php:530
-msgid "Star"
-msgstr ""
-
-#: simple-floating-menu.php:924 simple-floating-menu.php:978
-msgid "Template 1"
-msgstr ""
-
-#: simple-floating-menu.php:933 simple-floating-menu.php:987
-msgid "Template 10"
-msgstr ""
-
-#: simple-floating-menu.php:988
-msgid "Template 11"
-msgstr ""
-
-#: simple-floating-menu.php:989
-msgid "Template 12"
-msgstr ""
-
-#: simple-floating-menu.php:990
-msgid "Template 13"
-msgstr ""
-
-#: simple-floating-menu.php:925 simple-floating-menu.php:979
-msgid "Template 2"
-msgstr ""
-
-#: simple-floating-menu.php:926 simple-floating-menu.php:980
-msgid "Template 3"
-msgstr ""
-
-#: simple-floating-menu.php:927 simple-floating-menu.php:981
-msgid "Template 4"
-msgstr ""
-
-#: simple-floating-menu.php:928 simple-floating-menu.php:982
-msgid "Template 5"
-msgstr ""
-
-#: simple-floating-menu.php:929 simple-floating-menu.php:983
-msgid "Template 6"
-msgstr ""
-
-#: simple-floating-menu.php:930 simple-floating-menu.php:984
-msgid "Template 7"
-msgstr ""
-
-#: simple-floating-menu.php:931 simple-floating-menu.php:985
-msgid "Template 8"
-msgstr ""
-
-#: simple-floating-menu.php:932 simple-floating-menu.php:986
-msgid "Template 9"
-msgstr ""
-
-#: simple-floating-menu.php:698
-msgid "Text Decoration"
-msgstr ""
-
-#: simple-floating-menu.php:679
-msgid "Text Transform"
-msgstr ""
-
-#: simple-floating-menu.php:416
-msgid "This text will display on hovering the button"
-msgstr ""
-
-#: simple-floating-menu.php:457
-msgid "Tool Tip Background Color"
-msgstr ""
-
-#: simple-floating-menu.php:413
-msgid "Tool Tip Text"
-msgstr ""
-
-#: simple-floating-menu.php:461
-msgid "Tool Tip Text Color"
-msgstr ""
-
-#: simple-floating-menu.php:620
-msgid "Tool Tip Typography"
-msgstr ""
-
-#: simple-floating-menu.php:499
-msgid "Top Left"
-msgstr ""
-
-#: simple-floating-menu.php:500
-msgid "Top Middle"
-msgstr ""
-
-#: simple-floating-menu.php:501
-msgid "Top Right"
-msgstr ""
-
-#: simple-floating-menu.php:526
-msgid "Triangle"
-msgstr ""
-
-#: simple-floating-menu.php:345
-msgid "Type to filter"
-msgstr ""
-
-#: inc/google-fonts-list.php:156
-msgid "Underline"
+#: inc/google-fonts-list.php:146
+#: inc/google-fonts-list.php:155
+msgid "None"
 msgstr ""
 
 #: inc/google-fonts-list.php:147
 msgid "Uppercase"
 msgstr ""
 
-#: simple-floating-menu.php:515
+#: inc/google-fonts-list.php:148
+msgid "Lowercase"
+msgstr ""
+
+#: inc/google-fonts-list.php:149
+msgid "Capitalize"
+msgstr ""
+
+#: inc/google-fonts-list.php:156
+msgid "Underline"
+msgstr ""
+
+#: inc/google-fonts-list.php:157
+msgid "Line-through"
+msgstr ""
+
+#: inc/google-fonts-list.php:158
+msgid "Overline"
+msgstr ""
+
+#: inc/sale.php:21
+msgid "Black Friday Sale"
+msgstr ""
+
+#: inc/sale.php:22
+msgid "Black Friday on Super Floating & Flying Menu"
+msgstr ""
+
+#: inc/sale.php:23
+msgid "Get the Black Friday deal"
+msgstr ""
+
+#: inc/sale.php:31
+msgid "Holiday Sale"
+msgstr ""
+
+#: inc/sale.php:32
+msgid "Holiday deal on Super Floating & Flying Menu"
+msgstr ""
+
+#: inc/sale.php:33
+msgid "Get the holiday deal"
+msgstr ""
+
+#. translators: %d: discount percentage
+#: inc/sale.php:59
+msgid "%d%% OFF"
+msgstr ""
+
+#: inc/sale.php:128
+msgid "Sale"
+msgstr ""
+
+#: inc/sale.php:156
+msgid "100+ ready-made designs, imported in one click"
+msgstr ""
+
+#: inc/sale.php:157
+msgid "Circular fans, side panels, full screen and one page menus"
+msgstr ""
+
+#: inc/sale.php:158
+msgid "Show menus by schedule, user role and device"
+msgstr ""
+
+#: inc/sale.php:159
+msgid "37 panel animations and 16 animated trigger icons"
+msgstr ""
+
+#: inc/sale.php:165
+#: standalone/views/builder.php:246
+#: standalone/views/builder.php:716
+msgid "Close"
+msgstr ""
+
+#: inc/sale.php:173
+msgid "Everything in Simple Floating Menu, plus far more menus and motion. Special price for a limited time."
+msgstr ""
+
+#: inc/sale.php:184
+msgid "Hide until the next sale"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:136
+msgid "At least one button is needed. Clear its Button Url to hide it."
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:258
+#: standalone/class-sfm-standalone-admin.php:106
+#: standalone/views/builder.php:177
+msgid "Buttons"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:263
+msgid "Settings"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:268
+msgid "Import/Export"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:281
+msgid "Simple Floating Menu Settings"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:324
+msgid "Enable Floating Menu"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:337
+msgid "Display Setting Button on Menu"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:338
+msgid "Displays only for the Administrator on the Frontend so that you can quickly access the setting page for edit."
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:364
+#: standalone/views/builder.php:411
+msgid "Button"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:368
+#: standalone/views/button-editor.php:87
+msgid "Choose Icon"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:381
+#: standalone/class-sfm-standalone-store.php:589
+msgid "Ico Font"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:385
+#: standalone/class-sfm-standalone-store.php:594
+msgid "Font Awesome"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:389
+#: standalone/class-sfm-standalone-store.php:599
+msgid "Essential Icon"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:393
+#: standalone/class-sfm-standalone-store.php:604
+msgid "Material Icon"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:397
+#: standalone/class-sfm-standalone-store.php:609
+msgid "Elegant Icon"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:401
+msgid "Type to filter"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:462
+msgid "Button Url"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:465
+msgid "Leaving empty will not display the button"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:469
+msgid "Tool Tip Text"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:472
+msgid "This text will display on hovering the button"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:476
+#: includes/class-simple-floating-menu.php:483
+msgid "Open in New Tab"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:490
+msgid "Button Background Color"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:497
+msgid "Button Icon Color"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:501
+msgid "Button Background Color Hover"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:505
+msgid "Button Icon Color Hover"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:513
+msgid "Tool Tip Background Color"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:517
+msgid "Tool Tip Text Color"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:529
+msgid "Add New"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:532
+#: includes/class-simple-floating-menu.php:904
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:538
+msgid "Load Google Fonts Locally"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:538
+msgid "It is required to load the Google Fonts locally in order to comply with GDPR. However, if your website is not required to comply with GDPR then you can check this field off."
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:552
+msgid "Button Position"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:555
+msgid "Top Left"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:556
+msgid "Top Middle"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:557
+msgid "Top Right"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:558
+msgid "Bottom Left"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:559
+msgid "Bottom Middle"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:560
+msgid "Bottom Right"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:561
+msgid "Middle Left"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:562
+msgid "Middle Right"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:567
+#: standalone/views/builder.php:342
+msgid "Orientation"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:570
+#: standalone/views/builder.php:345
+msgid "Horizontal"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:571
+#: standalone/views/builder.php:346
 msgid "Vertical"
 msgstr ""
 
-#. %1$s is link start tag, %2$s is link end tag.
-#: simple-floating-menu.php:1250
-#, php-format
-msgid ""
-"We have noticed that you have been using Simple Floating Menu for some time. "
-"We hope you love it, and we would really appreciate it if you would %1$sgive "
-"us a 5 stars rating%2$s and spread your words to the world."
+#: includes/class-simple-floating-menu.php:577
+#: standalone/class-sfm-standalone-admin.php:107
+msgid "Template"
 msgstr ""
 
-#: simple-floating-menu.php:569
+#: includes/class-simple-floating-menu.php:580
+#: standalone/class-sfm-standalone-templates.php:22
+#: standalone/views/builder.php:21
+msgid "Template 1"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:581
+#: standalone/class-sfm-standalone-templates.php:29
+#: standalone/views/builder.php:22
+msgid "Template 2"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:582
+#: standalone/class-sfm-standalone-templates.php:36
+#: standalone/views/builder.php:23
+msgid "Template 3"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:588
+msgid "Button Style"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:591
+msgid "Rectangle"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:592
+#: standalone/class-sfm-standalone-store.php:559
+msgid "Round"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:593
+#: standalone/class-sfm-standalone-store.php:560
+msgid "Triangle"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:594
+#: standalone/class-sfm-standalone-store.php:561
+msgid "Rhombus"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:595
+#: standalone/class-sfm-standalone-store.php:562
+msgid "Pentagon"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:596
+#: standalone/class-sfm-standalone-store.php:563
+msgid "Hexagon"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:597
+#: standalone/class-sfm-standalone-store.php:564
+msgid "Star"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:598
+#: standalone/class-sfm-standalone-store.php:565
+msgid "Rabbet"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:599
+#: standalone/class-sfm-standalone-store.php:566
+msgid "Oval"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:609
+msgid "Button Height"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:620
+msgid "Button Width"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:631
+msgid "Button Shadow"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:636
+#: standalone/views/builder.php:43
 msgid "X"
 msgstr ""
 
-#: simple-floating-menu.php:573
+#: includes/class-simple-floating-menu.php:640
+#: standalone/views/builder.php:44
 msgid "Y"
 msgstr ""
 
-#: simple-floating-menu.php:1254
+#: includes/class-simple-floating-menu.php:644
+#: standalone/views/builder.php:45
+msgid "Blur"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:660
+msgid "Icon Size"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:671
+msgid "Icon Vertical Position"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:687
+msgid "Tool Tip Typography"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:692
+#: standalone/views/builder.php:471
+msgid "Font Family"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:726
+#: standalone/views/builder.php:488
+msgid "Font Style"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:746
+#: standalone/views/builder.php:498
+msgid "Text Transform"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:765
+#: standalone/views/builder.php:508
+msgid "Text Decoration"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:784
+#: standalone/views/builder.php:518
+msgid "Font Size"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:798
+#: standalone/views/builder.php:527
+msgid "Line Height"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:812
+#: standalone/views/builder.php:536
+msgid "Letter Spacing"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:831
+msgid "Floating Menu Top Offset"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:843
+msgid "Floating Menu Bottom Offset"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:855
+msgid "Floating Menu Left Offset"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:867
+msgid "Floating Menu Right Offset"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:883
+msgid "Spacing Between Buttons"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:894
+msgid "Z Index"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:915
+msgid "Export Settings"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:921
+msgid "Download Settings"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:928
+msgid "Import Settings"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:943
+msgid "Choose a JSON file or drag it here"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:947
+msgid "Import"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:1120
+msgid "Sorry, your nonce was not correct. Please try again."
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:1129
+msgid "Settings saved!"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:1186
+msgid "Please upload a valid .json file"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:1192
+msgid "Please upload a file to import"
+msgstr ""
+
+#. translators: %1$s is link start tag, %2$s is link end tag.
+#: includes/class-simple-floating-menu.php:1238
+msgid "We have noticed that you have been using Simple Floating Menu for some time. We hope you love it, and we would really appreciate it if you would %1$sgive us a 5 stars rating%2$s and spread your words to the world."
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:1242
 msgid "Yes, of course"
 msgstr ""
 
-#: simple-floating-menu.php:827
-msgid "Z Index"
+#: includes/class-simple-floating-menu.php:1243
+msgid "I have already rated"
+msgstr ""
+
+#: includes/class-simple-floating-menu.php:1281
+msgid "Dismiss this notice."
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:36
+#: standalone/class-sfm-standalone-admin.php:37
+#: standalone/class-sfm-standalone-cpt.php:25
+msgid "Floating Menus"
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:85
+msgid "Untitled menu"
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:86
+msgid "No buttons"
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:87
+msgid "1 button"
+msgstr ""
+
+#. translators: %d: how many buttons the file holds.
+#: standalone/class-sfm-standalone-admin.php:89
+msgid "%d buttons"
+msgstr ""
+
+#. translators: %s: the largest file accepted, already formatted.
+#: standalone/class-sfm-standalone-admin.php:91
+msgid "That file is bigger than %s."
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:92
+msgid "That file is not JSON."
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:93
+msgid "That is not a menu exported from this plugin."
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:94
+msgid "That file could not be read."
+msgstr ""
+
+#. translators: %d: how many buttons the menu has.
+#: standalone/class-sfm-standalone-admin.php:126
+msgid "%d button"
+msgid_plural "%d buttons"
+msgstr[0] ""
+msgstr[1] ""
+
+#: standalone/class-sfm-standalone-admin.php:163
+msgid "Add a menu"
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:164
+msgid "Start an empty one, or bring in a menu you exported"
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:172
+msgid "New menu"
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:179
+#: standalone/views/builder.php:110
+#: standalone/views/builder.php:113
+msgid "Menu name"
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:181
+msgid "Name this menu"
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:184
+msgid "Create Menu"
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:187
+msgid "A new menu starts as a draft, so nothing appears on your site until you publish it."
+msgstr ""
+
+#: standalone/class-sfm-standalone-admin.php:194
+msgid "From a file"
+msgstr ""
+
+#: standalone/class-sfm-standalone-cpt.php:26
+#: standalone/views/builder.php:116
+msgid "Floating Menu"
+msgstr ""
+
+#: standalone/class-sfm-standalone-cpt.php:27
+msgid "Add Menu"
+msgstr ""
+
+#: standalone/class-sfm-standalone-cpt.php:28
+#: standalone/class-sfm-standalone-page.php:187
+#: standalone/class-sfm-standalone-page.php:188
+msgid "Edit Menu"
+msgstr ""
+
+#: standalone/class-sfm-standalone-cpt.php:29
+msgid "Search Menus"
+msgstr ""
+
+#: standalone/class-sfm-standalone-cpt.php:30
+msgid "No menus yet."
+msgstr ""
+
+#: standalone/class-sfm-standalone-cpt.php:31
+msgid "No menus in the trash."
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:288
+msgid "Remove this button?"
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:289
+msgid "This menu has unsaved changes."
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:290
+#: standalone/views/button-editor.php:19
+#: standalone/views/button-row.php:16
+msgid "Untitled button"
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:291
+#: standalone/views/builder.php:197
+msgid "Search your content"
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:294
+msgid "Design saved."
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:295
+msgid "The design could not be saved."
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:297
+msgid "Search icons"
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:299
+msgid "Search"
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:300
+msgid "No icons match that."
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:302
+#: standalone/views/button-row.php:27
+msgid "No link"
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:311
+msgid "You are not allowed to edit menus."
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:318
+msgid "Menu not found"
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:319
+msgid "Back to menus"
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:338
+msgid "You are not allowed to create menus."
+msgstr ""
+
+#: standalone/class-sfm-standalone-page.php:382
+#: standalone/class-sfm-standalone-page.php:432
+msgid "You are not allowed to edit this menu."
+msgstr ""
+
+#: standalone/class-sfm-standalone-store.php:539
+msgid "Top left"
+msgstr ""
+
+#: standalone/class-sfm-standalone-store.php:540
+msgid "Top middle"
+msgstr ""
+
+#: standalone/class-sfm-standalone-store.php:541
+msgid "Top right"
+msgstr ""
+
+#: standalone/class-sfm-standalone-store.php:542
+msgid "Middle left"
+msgstr ""
+
+#: standalone/class-sfm-standalone-store.php:543
+msgid "Middle right"
+msgstr ""
+
+#: standalone/class-sfm-standalone-store.php:544
+msgid "Bottom left"
+msgstr ""
+
+#: standalone/class-sfm-standalone-store.php:545
+msgid "Bottom middle"
+msgstr ""
+
+#: standalone/class-sfm-standalone-store.php:546
+msgid "Bottom right"
+msgstr ""
+
+#: standalone/class-sfm-standalone-store.php:558
+msgid "Square"
+msgstr ""
+
+#: standalone/class-sfm-standalone-templates.php:24
+#: standalone/class-sfm-standalone-templates.php:31
+msgid "Pointer tooltip"
+msgstr ""
+
+#: standalone/class-sfm-standalone-templates.php:25
+msgid "Classic"
+msgstr ""
+
+#: standalone/class-sfm-standalone-templates.php:32
+msgid "Grows on hover"
+msgstr ""
+
+#: standalone/class-sfm-standalone-templates.php:38
+msgid "Flush tooltip"
+msgstr ""
+
+#: standalone/class-sfm-standalone-templates.php:39
+msgid "No pointer"
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:47
+#: standalone/class-sfm-standalone-transfer.php:123
+msgid "Export"
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:70
+msgid "Choose a menu export file"
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:76
+msgid "Drop a menu export here"
+msgstr ""
+
+#. translators: %s: the words that read as a link.
+#: standalone/class-sfm-standalone-transfer.php:81
+msgid "or %s from your computer"
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:82
+msgid "choose a file"
+msgstr ""
+
+#. translators: %s: the largest file accepted, already formatted.
+#: standalone/class-sfm-standalone-transfer.php:90
+msgid "JSON, up to %s"
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:104
+msgid "Choose a different file"
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:114
+msgid "Import Menu"
+msgstr ""
+
+#. translators: %s: the Export row action.
+#: standalone/class-sfm-standalone-transfer.php:122
+msgid "A .json file exported from the %s link on this list."
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:146
+msgid "Menu imported. It is a draft until you publish it."
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:147
+msgid "Give the menu a name first."
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:148
+msgid "The menu could not be created. Nothing was changed."
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:149
+msgid "That file is not a menu export this plugin recognises. Nothing was changed."
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:150
+msgid "The file could not be read. Nothing was changed."
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:177
+msgid "You are not allowed to export this menu."
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:208
+msgid "You are not allowed to import menus."
+msgstr ""
+
+#: standalone/class-sfm-standalone-transfer.php:230
+msgid "Imported Menu"
+msgstr ""
+
+#: standalone/views/builder.php:29
+#: standalone/views/builder.php:35
+msgid "Background Color"
+msgstr ""
+
+#: standalone/views/builder.php:30
+#: standalone/views/builder.php:36
+msgid "Background Color (Hover)"
+msgstr ""
+
+#: standalone/views/builder.php:31
+msgid "Icon Color"
+msgstr ""
+
+#: standalone/views/builder.php:32
+msgid "Icon Color (Hover)"
+msgstr ""
+
+#: standalone/views/builder.php:37
+msgid "Text Color"
+msgstr ""
+
+#: standalone/views/builder.php:38
+msgid "Text Color (Hover)"
+msgstr ""
+
+#: standalone/views/builder.php:49
+msgid "Button Size (px)"
+msgstr ""
+
+#: standalone/views/builder.php:50
+msgid "Button Width (px)"
+msgstr ""
+
+#: standalone/views/builder.php:51
+msgid "Icon Size (px)"
+msgstr ""
+
+#: standalone/views/builder.php:52
+msgid "Icon Offset (px)"
+msgstr ""
+
+#: standalone/views/builder.php:53
+#: standalone/views/builder.php:382
+msgid "Spacing Between Buttons (px)"
+msgstr ""
+
+#: standalone/views/builder.php:54
+msgid "Offset from Top (px)"
+msgstr ""
+
+#: standalone/views/builder.php:55
+msgid "Offset from Bottom (px)"
+msgstr ""
+
+#: standalone/views/builder.php:56
+msgid "Offset from Left (px)"
+msgstr ""
+
+#: standalone/views/builder.php:57
+msgid "Offset from Right (px)"
+msgstr ""
+
+#: standalone/views/builder.php:61
+msgid "Background"
+msgstr ""
+
+#: standalone/views/builder.php:62
+msgid "Background (hover)"
+msgstr ""
+
+#: standalone/views/builder.php:63
+#: standalone/views/button-editor.php:82
+msgid "Icon"
+msgstr ""
+
+#: standalone/views/builder.php:64
+msgid "Icon (hover)"
+msgstr ""
+
+#: standalone/views/builder.php:65
+msgid "Tooltip Background"
+msgstr ""
+
+#: standalone/views/builder.php:66
+msgid "Tooltip Background (hover)"
+msgstr ""
+
+#: standalone/views/builder.php:67
+#: standalone/views/button-editor.php:172
+msgid "Tooltip Text"
+msgstr ""
+
+#: standalone/views/builder.php:68
+msgid "Tooltip Text (hover)"
+msgstr ""
+
+#. translators: %s: the menu being edited.
+#: standalone/views/builder.php:75
+msgid "Edit Menu: %s"
+msgstr ""
+
+#: standalone/views/builder.php:82
+msgid "Menu created. Add its buttons below."
+msgstr ""
+
+#: standalone/views/builder.php:83
+msgid "Menu saved."
+msgstr ""
+
+#: standalone/views/builder.php:84
+msgid "Menu imported."
+msgstr ""
+
+#: standalone/views/builder.php:106
+msgid "Menus"
+msgstr ""
+
+#: standalone/views/builder.php:118
+msgid "Show this menu on the front end"
+msgstr ""
+
+#: standalone/views/builder.php:121
+msgid "Enabled"
+msgstr ""
+
+#: standalone/views/builder.php:125
+#: standalone/views/builder.php:745
+msgid "Save Menu"
+msgstr ""
+
+#: standalone/views/builder.php:161
+msgid "Template, placement, button shape and size, colors, tooltip style and where the menu shows. Saved together with this menu."
+msgstr ""
+
+#: standalone/views/builder.php:168
+msgid "Edit Design Settings"
+msgstr ""
+
+#: standalone/views/builder.php:180
+msgid "Add"
+msgstr ""
+
+#: standalone/views/builder.php:191
+msgid "No buttons yet. Add one, or pick something from your content below."
+msgstr ""
+
+#: standalone/views/builder.php:195
+msgid "Add from content"
+msgstr ""
+
+#: standalone/views/builder.php:198
+msgid "Add from content&hellip;"
+msgstr ""
+
+#: standalone/views/builder.php:216
+msgid "(no title)"
+msgstr ""
+
+#: standalone/views/builder.php:226
+msgid "Drag to reorder. The menu shows the buttons in this order."
+msgstr ""
+
+#: standalone/views/builder.php:236
+msgid "Select a button on the left to edit it."
+msgstr ""
+
+#: standalone/views/builder.php:251
+#: standalone/views/builder.php:258
+msgid "Layout Settings"
+msgstr ""
+
+#: standalone/views/builder.php:258
+msgid "Layout"
+msgstr ""
+
+#: standalone/views/builder.php:260
+msgid "General Settings"
+msgstr ""
+
+#: standalone/views/builder.php:260
+msgid "General"
+msgstr ""
+
+#: standalone/views/builder.php:262
+msgid "Design Settings"
+msgstr ""
+
+#: standalone/views/builder.php:264
+msgid "Display Settings"
+msgstr ""
+
+#: standalone/views/builder.php:264
+msgid "Display"
+msgstr ""
+
+#: standalone/views/builder.php:273
+msgid "Select Template"
+msgstr ""
+
+#: standalone/views/builder.php:286
+msgid "Button Shape"
+msgstr ""
+
+#: standalone/views/builder.php:299
+msgid "Menu Position"
+msgstr ""
+
+#: standalone/views/builder.php:330
+#: standalone/views/builder.php:365
+#: standalone/views/builder.php:387
+#: standalone/views/builder.php:404
+msgid "Leave empty for default value"
+msgstr ""
+
+#: standalone/views/builder.php:352
+msgid "Button Sizes"
+msgstr ""
+
+#: standalone/views/builder.php:392
+msgid "Scroll Top Offset (px)"
+msgstr ""
+
+#: standalone/views/builder.php:396
+msgid "Space left above a section when a button scrolls to it"
+msgstr ""
+
+#: standalone/views/builder.php:401
+msgid "Z-Index"
+msgstr ""
+
+#: standalone/views/builder.php:429
+msgid "Shadow"
+msgstr ""
+
+#: standalone/views/builder.php:451
+#: standalone/views/button-editor.php:154
+msgid "Tooltip"
+msgstr ""
+
+#: standalone/views/builder.php:474
+msgid "Standard fonts"
+msgstr ""
+
+#: standalone/views/builder.php:479
+msgid "Google fonts"
+msgstr ""
+
+#: standalone/views/builder.php:523
+#: standalone/views/builder.php:541
+#: standalone/views/builder.php:568
+msgid "px"
+msgstr ""
+
+#: standalone/views/builder.php:548
+msgid "Tool Tip Padding (px)"
+msgstr ""
+
+#: standalone/views/builder.php:550
+msgid "Top"
+msgstr ""
+
+#: standalone/views/builder.php:550
+msgid "Right"
+msgstr ""
+
+#: standalone/views/builder.php:550
+msgid "Bottom"
+msgstr ""
+
+#: standalone/views/builder.php:550
+msgid "Left"
+msgstr ""
+
+#: standalone/views/builder.php:562
+msgid "Tool Tip Border Radius"
+msgstr ""
+
+#: standalone/views/builder.php:587
+msgid "Show/Hide in Pages"
+msgstr ""
+
+#: standalone/views/builder.php:590
+msgid "Show in All Pages"
+msgstr ""
+
+#: standalone/views/builder.php:591
+msgid "Hide in All Pages"
+msgstr ""
+
+#: standalone/views/builder.php:592
+msgid "Show in Selected Pages"
+msgstr ""
+
+#: standalone/views/builder.php:593
+msgid "Hide in Selected Pages"
+msgstr ""
+
+#: standalone/views/builder.php:600
+msgid "Default WordPress Pages"
+msgstr ""
+
+#: standalone/views/builder.php:608
+msgid "Front Page"
+msgstr ""
+
+#: standalone/views/builder.php:614
+msgid "Home/Blog Page"
+msgstr ""
+
+#: standalone/views/builder.php:620
+msgid "All Archive Pages"
+msgstr ""
+
+#: standalone/views/builder.php:626
+msgid "404 Page"
+msgstr ""
+
+#: standalone/views/builder.php:632
+msgid "Search Page"
+msgstr ""
+
+#. translators: %s: post type plural name, e.g. Pages
+#: standalone/views/builder.php:643
+msgid "All %s"
+msgstr ""
+
+#: standalone/views/builder.php:659
+msgid "Specific Archive Page"
+msgstr ""
+
+#. translators: %s: post type singular name, e.g. Page
+#: standalone/views/builder.php:687
+msgid "Specific %s"
+msgstr ""
+
+#: standalone/views/builder.php:715
+msgid "Save Changes"
+msgstr ""
+
+#: standalone/views/builder.php:730
+msgid "Dismiss"
+msgstr ""
+
+#: standalone/views/builder.php:739
+msgid "Move to Trash"
+msgstr ""
+
+#: standalone/views/button-editor.php:35
+msgid "Link"
+msgstr ""
+
+#: standalone/views/button-editor.php:40
+msgid "Label"
+msgstr ""
+
+#: standalone/views/button-editor.php:46
+msgid "Names the button in the list, and stands in for the tooltip when that is left empty."
+msgstr ""
+
+#: standalone/views/button-editor.php:51
+msgid "URL"
+msgstr ""
+
+#: standalone/views/button-editor.php:58
+msgid "A page on your site, a full web address, mailto: or tel:, or #section for somewhere on the same page."
+msgstr ""
+
+#: standalone/views/button-editor.php:63
+msgid "CSS classes"
+msgstr ""
+
+#: standalone/views/button-editor.php:72
+msgid "Title attribute"
+msgstr ""
+
+#: standalone/views/button-editor.php:103
+msgid "Choose"
+msgstr ""
+
+#: standalone/views/button-editor.php:111
+msgid "Behavior"
+msgstr ""
+
+#: standalone/views/button-editor.php:118
+msgid "Action"
+msgstr ""
+
+#: standalone/views/button-editor.php:122
+msgid "Open the link"
+msgstr ""
+
+#: standalone/views/button-editor.php:123
+msgid "Scroll to Section ID"
+msgstr ""
+
+#: standalone/views/button-editor.php:124
+msgid "Back to Top"
+msgstr ""
+
+#: standalone/views/button-editor.php:125
+msgid "Scroll to Bottom"
+msgstr ""
+
+#: standalone/views/button-editor.php:131
+msgid "Section ID"
+msgstr ""
+
+#: standalone/views/button-editor.php:136
+msgid "Without the leading #."
+msgstr ""
+
+#: standalone/views/button-editor.php:147
+msgid "Open in a new tab"
+msgstr ""
+
+#: standalone/views/button-editor.php:166
+msgid "Show Tooltip"
+msgstr ""
+
+#: standalone/views/button-editor.php:178
+msgid "Falls back to the label when left empty."
+msgstr ""
+
+#: standalone/views/button-editor.php:184
+msgid "Colors"
+msgstr ""
+
+#: standalone/views/button-row.php:34
+msgid "Reorder this button with the up and down arrow keys"
+msgstr ""
+
+#: standalone/views/button-row.php:35
+msgid "Drag, or use the up and down arrow keys"
+msgstr ""
+
+#: standalone/views/button-row.php:49
+msgid "Remove this button"
+msgstr ""
+
+#: standalone/views/button-row.php:50
+msgid "Remove"
 msgstr ""

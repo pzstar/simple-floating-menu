@@ -897,3 +897,23 @@
     direction: ltr;
     text-align: right;
 }
+
+#adminmenu .sfm-sale-badge {
+    display: inline-block;
+    margin-right: 4px;
+    padding: 0 6px;
+    border-radius: 9px;
+    background: #ffd60a;
+    color: #0d0d12;
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 17px;
+    text-transform: uppercase;
+    vertical-align: top;
+}
+
+.plugins .sfm-sale-link {
+    color: #b32d2e;
+    font-weight: 700;
+    white-space: nowrap;
+}

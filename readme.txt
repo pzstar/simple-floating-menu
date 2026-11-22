@@ -3,7 +3,7 @@ Contributors: hashthemes
 Tags: floating menu, floating buttons, sticky buttons, social buttons, back to top
 Requires at least: 6.3
 Tested up to: 7.1
-Stable tag: 1.6.0
+Stable tag: 1.6.1
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -250,6 +250,10 @@ Prefer a single bar with a live preview? Open the Simple Floating Menu screen in
 11. Display settings for a menu: show or hide it on all pages, or only on the pages you pick.
 
 == Changelog ==
+= 1.6.1 - 22 Nov, 2026 =
+* New: during the Black Friday and Christmas & New Year sales, a floating sale button on the plugin's screens shows the Super Floating & Flying Menu deal. It can be hidden until the next sale.
+* New: a Sale badge on the Free vs Pro menu item and a deal link on the Plugins screen while a sale is on.
+
 = 1.6.0 - 16 Nov, 2026 =
 * Changed: Essential Icons are now written esi-add rather than essentialicon-add, the same in every HashThemes theme and plugin. Icons already chosen in your menus and standalone menus are renamed automatically when the plugin updates.
 * Changed: Font Awesome updated to 7.3.1 (with the Font Awesome 4 names built in) and Material Design Icons to 7.4.47.
