@@ -51,6 +51,7 @@ if (!class_exists('Simple_Floating_Menu')) {
 
             // Registered late so the premium link sits at the end of the menu
             add_action('admin_menu', array($this, 'load_upgrade_menu'), 100);
+            add_action('admin_print_footer_scripts', array($this, 'docs_link_new_tab'));
 
             add_action('admin_footer', array($this, 'sfm_dymanic_styles'));
 
@@ -99,6 +100,27 @@ if (!class_exists('Simple_Floating_Menu')) {
             if ($hook) {
                 add_action('admin_print_styles-' . $hook, array($this, 'free_vs_pro_styles'));
             }
+
+            global $submenu;
+            $submenu['simple-floating-menu'][] = array(esc_html__('Documentation', 'simple-floating-menu'), 'manage_options', SFM_DOCS_URL);
+        }
+
+        public static function docs_button() {
+            return '<a class="button sfm-docs-button" href="' . esc_url(SFM_DOCS_URL) . '" target="_blank" rel="noopener"><span class="dashicons dashicons-book-alt" aria-hidden="true"></span>' . esc_html__('Documentation', 'simple-floating-menu') . '</a>';
+        }
+
+        public function docs_link_new_tab() {
+            ?>
+            <script>
+                (function () {
+                    var link = document.querySelector('#adminmenu a[href="<?php echo esc_js(SFM_DOCS_URL); ?>"]');
+                    if (link) {
+                        link.target = '_blank';
+                        link.rel = 'noopener';
+                    }
+                })();
+            </script>
+            <?php
         }
 
         public function free_vs_pro_page() {
@@ -280,6 +302,7 @@ if (!class_exists('Simple_Floating_Menu')) {
                         <i class="esi-menu"></i>
                         <?php esc_html_e('Simple Floating Menu Settings', 'simple-floating-menu'); ?>
                         <span>- v <?php echo SFM_VERSION; ?></span>
+                        <?php echo self::docs_button(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in docs_button() ?>
                     </h2>
                 </div>
 

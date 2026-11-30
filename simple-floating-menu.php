@@ -20,6 +20,7 @@ define('SFM_FILE', __FILE__);
 define('SFM_PLUGIN_BASENAME', plugin_basename(SFM_FILE));
 define('SFM_PATH', plugin_dir_path(SFM_FILE));
 define('SFM_URL', plugins_url('/', SFM_FILE));
+define('SFM_DOCS_URL', 'https://hashthemes.com/documentation/simple-floating-menu-documentation/');
 
 /**
  * Whether this plugin should load. The premium plugin stands it down with

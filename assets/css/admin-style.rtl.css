@@ -917,3 +917,19 @@
     font-weight: 700;
     white-space: nowrap;
 }
+
+.sfm-title-bar h2 .sfm-docs-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-right: auto;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: none;
+}
+
+.sfm-title-bar h2 .sfm-docs-button .dashicons {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+}

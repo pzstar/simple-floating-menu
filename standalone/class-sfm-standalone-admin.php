@@ -92,6 +92,8 @@ class SFM_Standalone_Admin {
             'notJson' => __('That file is not JSON.', 'simple-floating-menu'),
             'notRecognised' => __('That is not a menu exported from this plugin.', 'simple-floating-menu'),
             'unreadable' => __('That file could not be read.', 'simple-floating-menu'),
+            'docsUrl' => SFM_DOCS_URL,
+            'docsLabel' => __('Documentation', 'simple-floating-menu'),
         ));
     }
 
