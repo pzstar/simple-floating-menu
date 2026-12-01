@@ -11,7 +11,6 @@ defined('ABSPATH') or die;
     <h2>
         <i class="esi-menu"></i>
         <?php esc_html_e('Free vs Pro', 'simple-floating-menu'); ?>
-        <?php echo Simple_Floating_Menu::docs_button(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in docs_button() ?>
     </h2>
 </div>
 

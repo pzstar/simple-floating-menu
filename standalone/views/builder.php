@@ -122,7 +122,7 @@ $sfm_colors = array(
             </label>
 
             <div class="sfm-topbar-actions">
-                <a class="button" href="<?php echo esc_url(SFM_DOCS_URL); ?>" target="_blank" rel="noopener"><span class="dashicons dashicons-book-alt" aria-hidden="true"></span><?php esc_html_e('Documentation', 'simple-floating-menu'); ?></a>
+                <a class="button" href="<?php echo esc_url(SFM_DOCS_URL . '#TheBuilder'); ?>" target="_blank" rel="noopener"><span class="dashicons dashicons-book-alt" aria-hidden="true"></span><?php esc_html_e('Documentation', 'simple-floating-menu'); ?></a>
                 <button type="submit" class="button button-primary sfm-save"><?php esc_html_e('Save Menu', 'simple-floating-menu'); ?></button>
             </div>
         </div>

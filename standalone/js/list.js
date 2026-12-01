@@ -40,16 +40,6 @@
         /* Add New belongs to the post editor, which this type does not use. */
         var addNew = document.querySelector('.wrap .page-title-action');
 
-        if (addNew && sfmList.docsUrl) {
-            var docs = document.createElement('a');
-            docs.className = 'page-title-action';
-            docs.href = sfmList.docsUrl;
-            docs.target = '_blank';
-            docs.rel = 'noopener';
-            docs.textContent = sfmList.docsLabel;
-            addNew.insertAdjacentElement('afterend', docs);
-        }
-
         if (addNew) {
             addNew.setAttribute('href', '#sfm-add-panel');
 
